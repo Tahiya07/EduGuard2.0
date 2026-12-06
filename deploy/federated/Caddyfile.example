@@ -1,0 +1,8 @@
+# Copy this file to a private Caddyfile and replace the hostname with the
+# coordinator's DNS name on the school LAN. The hostname must resolve to the
+# coordinator's LAN address on both the coordinator and every client computer.
+# Caddy's internal CA issues a leaf certificate whose SAN matches this hostname.
+{$EDUGUARD_COORDINATOR_HOST}:443 {
+	tls internal
+	reverse_proxy 127.0.0.1:8000
+}

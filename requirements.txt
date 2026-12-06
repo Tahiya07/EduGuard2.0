@@ -1,0 +1,53 @@
+
+# -----------------------------
+# Core
+# -----------------------------
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.2
+seaborn==0.13.2
+scikit-learn==1.5.1
+joblib==1.4.2
+
+# -----------------------------
+# PyTorch / Transformers
+# -----------------------------
+torch==2.3.1
+transformers==4.41.0
+tokenizers==0.19.1
+accelerate==0.33.0
+safetensors==0.4.3
+peft==0.11.1
+sentence-transformers==2.7.0
+
+# -----------------------------
+# Retrieval
+# -----------------------------
+faiss-cpu==1.8.0.post1
+
+# -----------------------------
+# Local Qwen GGUF inference
+# -----------------------------
+llama-cpp-python==0.2.89
+
+# -----------------------------
+# Document / image ingestion
+# -----------------------------
+PyMuPDF==1.24.9
+Pillow==10.4.0
+pytesseract==0.3.13
+easyocr==1.7.2
+
+# -----------------------------
+# API
+# -----------------------------
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic-settings==2.7.1
+
+# -----------------------------
+# Runtime utilities
+# -----------------------------
+psutil==6.0.0
+tqdm==4.66.4

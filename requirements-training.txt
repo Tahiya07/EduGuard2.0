@@ -1,0 +1,18 @@
+# Research and training dependencies. The optional live federated client also
+# uses the training stack; production installs receive PEFT from requirements.txt.
+# Install research-only extras with: pip install -r requirements-training.txt
+
+peft>=0.11.0,<0.12
+transformers>=4.41.0,<4.42
+accelerate>=0.33.0
+# Optional GPU memory reduction for configs that set load_in_4bit=true.
+bitsandbytes>=0.43.3
+safetensors>=0.4.3
+sentencepiece>=0.2.0
+protobuf>=4.25.0
+huggingface_hub>=0.23.0
+scipy>=1.11.0
+opacus>=1.4.0,<2.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+pytest>=7.4.0
