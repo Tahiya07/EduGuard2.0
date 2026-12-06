@@ -1,0 +1,48 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+frontend/.env*
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Frontend build output
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# Local runtime data, downloaded models, and generated checkpoints
+data/vector_store/
+data/web_sessions/
+data/federated_local/
+models/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+checkpoint-*/
+
+# Build outputs and editor files
+build/
+release/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated Windows distribution binaries
+/dist/*
+!/dist/README.md
+!/dist/manifest.json

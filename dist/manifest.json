@@ -1,0 +1,38 @@
+{
+  "source": "Eduguard/dist local build snapshot",
+  "file_count": 14617,
+  "total_bytes": 6192324823,
+  "not_committed_reason": "Generated Windows distributions and bundled model weights exceed GitHub ordinary Git per-file (100 MiB) and push-size limits. The existing EduGuard.zip is over 2 GiB.",
+  "large_files": [
+    {
+      "path": "EduGuard.zip",
+      "bytes": 2317653751,
+      "sha256": "ef96d07ce307ed77b756bccef13c4b97418a18a074ad6be20708b618e37b4133"
+    },
+    {
+      "path": "EduGuard/models/qwen_bloom_federated0.5B_fedprox_iid_r20_best_r20_merged/model.safetensors",
+      "bytes": 988108376,
+      "sha256": "4b1944ae590843610e45c66d4a46460b3584f5fac6bec87fb99cddb4ef7c3772"
+    },
+    {
+      "path": "EduGuard/models/gguf/qwen15b_multitask_eduguard_v3_9_q4_k_m.gguf",
+      "bytes": 986048160,
+      "sha256": "9cab3f45e50387f1e83db1504fb1c08efa69daaa31b0916eba62db38eba1bcc2"
+    },
+    {
+      "path": "EduGuardBackend/_internal/torch/lib/torch_cpu.dll",
+      "bytes": 305081856,
+      "sha256": "7f27d88b9deaf56009faf66c92117b4a8246a245c3079c4d72026cbb8912d980"
+    },
+    {
+      "path": "EduGuard/backend/_internal/torch/lib/torch_cpu.dll",
+      "bytes": 305081856,
+      "sha256": "7f27d88b9deaf56009faf66c92117b4a8246a245c3079c4d72026cbb8912d980"
+    },
+    {
+      "path": "EduGuard/models/bge-small/model.safetensors",
+      "bytes": 133466304,
+      "sha256": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad"
+    }
+  ]
+}
