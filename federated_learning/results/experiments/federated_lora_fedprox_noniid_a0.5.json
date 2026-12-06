@@ -1,0 +1,4043 @@
+{
+  "format": "federated_bloom_result_v1",
+  "run_id": "standalone",
+  "experiment_id": "fedprox_noniid_a0.5",
+  "git_revision": "3aeed3dc35db584bed49151fd422eb6ab1ee8f0b",
+  "config_hash": "42f52df311324c2dfaf755886b000fef5a33451dced970633b4a49c59fe9b1b5",
+  "dataset_hashes": {
+    "data/figshare_bloom_v1_train.csv": "d5cd8c28c4b6cbfc6b6803830c64185df6fb591466d1abf145d84f6b24f9fc4d",
+    "data/figshare_bloom_v1_val.csv": "14cd9304434d97d9add2ed13a30ed9bf3adb09373b4f6d3f03c6efd141fe4ef0",
+    "data/figshare_bloom_v1_test.csv": "7ee161c5f006a8e939df97d7528a1ec64e877701ac74c56e1afd63d0a262eb97"
+  },
+  "model_identifier": "Qwen/Qwen2.5-0.5B-Instruct",
+  "seed": 42,
+  "status": "EXECUTED",
+  "start_time": "2026-10-17T14:41:20.627532+00:00",
+  "end_time": "2026-10-17T17:44:58.563391+00:00",
+  "setting_tag": "fedprox_noniid_a0.5",
+  "training": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "finetune_learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.1,
+    "batch_size": 2,
+    "gradient_accumulation_steps": 8,
+    "max_grad_norm": 1.0,
+    "local_epochs": 3.0,
+    "federated_rounds": 20,
+    "client_count": 8,
+    "algorithm": "fedprox",
+    "prox_mu": 0.01,
+    "label_smoothing": 0.05,
+    "use_class_weights": true,
+    "configured": {
+      "local_epochs": 3.0,
+      "federated_rounds": 20,
+      "client_count": 8,
+      "optimizer_steps_per_client_per_round": {
+        "teacher_site_00": 75,
+        "teacher_site_01": 42,
+        "teacher_site_02": 78,
+        "teacher_site_03": 33,
+        "teacher_site_04": 36,
+        "teacher_site_05": 18,
+        "teacher_site_06": 30,
+        "teacher_site_07": 3
+      },
+      "optimizer_steps_per_round_all_clients": 315,
+      "total_optimizer_steps_estimate": 6300
+    },
+    "actual": {
+      "federated_rounds_configured": 20,
+      "federated_rounds_completed": 20,
+      "optimizer_steps_per_client_per_round": {
+        "round_01": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_02": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_03": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_04": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_05": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_06": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_07": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_08": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_09": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_10": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_11": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_12": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_13": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_14": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_15": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_16": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_17": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_18": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_19": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "round_20": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        }
+      },
+      "optimizer_steps_per_round_all_clients": [
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315,
+        315
+      ],
+      "total_optimizer_steps_completed": 6300,
+      "per_round": [
+        {
+          "round": 1,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 2,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 3,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 4,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 5,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 6,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 7,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 8,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 9,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 10,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 11,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 12,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 13,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 14,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 15,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 16,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 17,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 18,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 19,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        },
+        {
+          "round": 20,
+          "optimizer_steps_per_client": {
+            "teacher_site_00": 75,
+            "teacher_site_01": 42,
+            "teacher_site_02": 78,
+            "teacher_site_03": 33,
+            "teacher_site_04": 36,
+            "teacher_site_05": 18,
+            "teacher_site_06": 30,
+            "teacher_site_07": 3
+          },
+          "optimizer_steps_round_total": 315
+        }
+      ],
+      "execution_status": "COMPLETE",
+      "privacy_accounting_steps_source": "actual_global_step",
+      "privacy_accounting_steps": 6300
+    },
+    "training_budget_comparison": {
+      "centralized_optimizer_steps": null,
+      "federated_total_optimizer_steps": 6300,
+      "federated_configured_optimizer_steps_estimate": 6300,
+      "federated_actual_optimizer_steps_completed": 6300,
+      "steps_per_client_per_round_configured": {
+        "teacher_site_00": 75,
+        "teacher_site_01": 42,
+        "teacher_site_02": 78,
+        "teacher_site_03": 33,
+        "teacher_site_04": 36,
+        "teacher_site_05": 18,
+        "teacher_site_06": 30,
+        "teacher_site_07": 3
+      },
+      "steps_per_round_all_clients_configured": 315,
+      "comparable_budget": false,
+      "budget_ratio_federated_over_centralized": null
+    },
+    "optimizer_steps_per_client_per_round": {
+      "teacher_site_00": 75,
+      "teacher_site_01": 42,
+      "teacher_site_02": 78,
+      "teacher_site_03": 33,
+      "teacher_site_04": 36,
+      "teacher_site_05": 18,
+      "teacher_site_06": 30,
+      "teacher_site_07": 3
+    },
+    "optimizer_steps_per_round_all_clients": 315,
+    "total_optimizer_steps_estimate": 6300
+  },
+  "lora": {
+    "r": 32,
+    "lora_alpha": 64,
+    "lora_dropout": 0.1,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "modules_to_save": [
+      "score"
+    ],
+    "task_type": "SEQ_CLS"
+  },
+  "trainable_aggregation_state": {
+    "includes": [
+      "lora_adapter_parameters (lora_A, lora_B on target_modules)",
+      "classification_score_head (modules_to_save=['score'])"
+    ],
+    "excludes": [
+      "frozen_base_model_weights",
+      "optimizer_state",
+      "scheduler_state",
+      "non_trainable_buffers"
+    ],
+    "selection_rule": "training.federated.aggregation.is_trainable_key",
+    "aggregation": "fedavg_sample_weighted",
+    "trainable_parameter_count": 17607168,
+    "trainable_param_breakdown": {
+      "lora_trainable_parameters": 17596416,
+      "score_head_trainable_parameters": 10752,
+      "total_trainable_parameters": 17607168
+    }
+  },
+  "client_sample_counts": {
+    "teacher_site_00": 394,
+    "teacher_site_01": 220,
+    "teacher_site_02": 415,
+    "teacher_site_03": 164,
+    "teacher_site_04": 183,
+    "teacher_site_05": 94,
+    "teacher_site_06": 146,
+    "teacher_site_07": 15
+  },
+  "partition": {
+    "strategy": "non_iid_label",
+    "dirichlet_alpha": 0.5
+  },
+  "communication": {
+    "upload_bytes": 11283921120,
+    "download_bytes": 11287361760,
+    "total_bytes": 22571282880,
+    "trainable_parameter_count": 17607168,
+    "trainable_param_breakdown": {
+      "lora_trainable_parameters": 17596416,
+      "score_head_trainable_parameters": 10752,
+      "total_trainable_parameters": 17607168
+    },
+    "adapter_size_bytes": 70546011,
+    "adapter_size_mb": 67.2779,
+    "per_round_upload_bytes": [
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056,
+      564196056
+    ],
+    "per_round_download_bytes": [
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088,
+      564368088
+    ],
+    "per_client_upload_bytes_last_round": {
+      "teacher_site_00": 70524507,
+      "teacher_site_01": 70524507,
+      "teacher_site_02": 70524507,
+      "teacher_site_03": 70524507,
+      "teacher_site_04": 70524507,
+      "teacher_site_05": 70524507,
+      "teacher_site_06": 70524507,
+      "teacher_site_07": 70524507
+    },
+    "per_client_download_bytes_last_round": {
+      "teacher_site_00": 70546011,
+      "teacher_site_01": 70546011,
+      "teacher_site_02": 70546011,
+      "teacher_site_03": 70546011,
+      "teacher_site_04": 70546011,
+      "teacher_site_05": 70546011,
+      "teacher_site_06": 70546011,
+      "teacher_site_07": 70546011
+    }
+  },
+  "metrics": {
+    "evaluation_status": "EVALUATED",
+    "accuracy": 0.7943,
+    "macro_f1": 0.7848,
+    "per_class_f1": {
+      "Remember": 0.8257,
+      "Understand": 0.8207,
+      "Apply": 0.6813,
+      "Analyze": 0.8095,
+      "Evaluate": 0.8182,
+      "Create": 0.7532
+    },
+    "per_class": {
+      "Remember": {
+        "precision": 0.7377,
+        "recall": 0.9375,
+        "f1": 0.8257,
+        "support": 48
+      },
+      "Understand": {
+        "precision": 0.9115,
+        "recall": 0.7464,
+        "f1": 0.8207,
+        "support": 138
+      },
+      "Apply": {
+        "precision": 0.6458,
+        "recall": 0.7209,
+        "f1": 0.6813,
+        "support": 43
+      },
+      "Analyze": {
+        "precision": 0.7907,
+        "recall": 0.8293,
+        "f1": 0.8095,
+        "support": 41
+      },
+      "Evaluate": {
+        "precision": 0.8,
+        "recall": 0.8372,
+        "f1": 0.8182,
+        "support": 43
+      },
+      "Create": {
+        "precision": 0.725,
+        "recall": 0.7838,
+        "f1": 0.7532,
+        "support": 37
+      }
+    },
+    "n_eval": 350,
+    "quadratic_weighted_kappa": 0.8315,
+    "within_one_level_accuracy": 0.8857,
+    "severe_error_rate": 0.0571,
+    "ece": 0.1625,
+    "confusion_matrix": [
+      [
+        45,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        13,
+        103,
+        10,
+        6,
+        5,
+        1
+      ],
+      [
+        1,
+        1,
+        31,
+        0,
+        2,
+        8
+      ],
+      [
+        1,
+        6,
+        0,
+        34,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        1,
+        36,
+        2
+      ],
+      [
+        0,
+        0,
+        4,
+        2,
+        2,
+        29
+      ]
+    ]
+  },
+  "runtime_seconds": 11017.9202,
+  "history": [
+    {
+      "round": 1,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 1,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "aggregation_diagnostics": {
+        "global_trainable_state_norm": 42.37645483192119,
+        "aggregated_update_norm": 0.8920376032096156,
+        "per_client": [
+          {
+            "client_id": "teacher_site_00",
+            "n_samples": 394,
+            "update_norm": 0.9999999930441845,
+            "local_state_norm": 42.387758419811675,
+            "lora_a_norm": 0.49192787602618665,
+            "lora_b_norm": 0.5187177429715751,
+            "score_head_norm": 0.6992416277676899,
+            "upload_bytes": 70524507
+          },
+          {
+            "client_id": "teacher_site_01",
+            "n_samples": 220,
+            "update_norm": 0.999999980045686,
+            "local_state_norm": 42.3735368000932,
+            "lora_a_norm": 0.4682987826941033,
+            "lora_b_norm": 0.45614779642856296,
+            "score_head_norm": 0.7567201583359332,
+            "upload_bytes": 70524507
+          },
+          {
+            "client_id": "teacher_site_02",
+            "n_samples": 415,
+            "update_norm": 0.9999999495139479,
+            "local_state_norm": 42.39047167126414,
+            "lora_a_norm": 0.46302983185325625,
+            "lora_b_norm": 0.5384233162800105,
+            "score_head_norm": 0.7040622176540077,
+            "upload_bytes": 70524507
+          },
+          {
+            "client_id": "teacher_site_03",
+            "n_samples": 164,
+            "update_norm": 1.0000000601830816,
+            "local_state_norm": 42.3710012777674,
+            "lora_a_norm": 0.4582566388454091,
+            "lora_b_norm": 0.4253228458289687,
+            "score_head_norm": 0.780449517993459,
+            "upload_bytes": 70524507
+          },
+          {
+            "client_id": "teacher_site_04",
+            "n_samples": 183,
+            "update_norm": 0.9999999883948475,
+            "local_state_norm": 42.389102590192536,
+            "lora_a_norm": 0.4003595650142424,
+            "lora_b_norm": 0.48914906455900004,
+            "score_head_norm": 0.774884112711286,
+            "upload_bytes": 70524507
+          },
+          {
+            "client_id": "teacher_site_05",
+            "n_samples": 94,
+            "update_norm": 1.0000000166692187,
+            "local_state_norm": 42.38230285879606,
+            "lora_a_norm": 0.26889780267509106,
+            "lora_b_norm": 0.4373842160691821,
+            "score_head_norm": 0.8581311395051998,
+            "upload_bytes": 70524507
+          },
+          {
+            "client_id": "teacher_site_06",
+            "n_samples": 146,
+            "update_norm": 1.0000000142472345,
+            "local_state_norm": 42.3615135489463,
+            "lora_a_norm": 0.4821587388455708,
+            "lora_b_norm": 0.36062764750193393,
+            "score_head_norm": 0.7984176093414639,
+            "upload_bytes": 70524507
+          },
+          {
+            "client_id": "teacher_site_07",
+            "n_samples": 15,
+            "update_norm": 0.9999999957663022,
+            "local_state_norm": 42.37852086060197,
+            "lora_a_norm": 0.07973872712476314,
+            "lora_b_norm": 0.2111385536262071,
+            "score_head_norm": 0.9741982540026235,
+            "upload_bytes": 70524507
+          }
+        ]
+      },
+      "accuracy": 0.2178,
+      "macro_f1": 0.1538,
+      "per_class": {
+        "Remember": {
+          "precision": 0.1842,
+          "recall": 0.4375,
+          "f1": 0.2593,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.4483,
+          "recall": 0.2847,
+          "f1": 0.3482,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.0902,
+          "recall": 0.2558,
+          "f1": 0.1333,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.1667,
+          "recall": 0.0238,
+          "f1": 0.0417,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.2105,
+          "recall": 0.1053,
+          "f1": 0.1404,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.0592,
+      "within_one_level_accuracy": 0.5559,
+      "severe_error_rate": 0.2149,
+      "ece": 0.1689,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          21,
+          13,
+          12,
+          1,
+          1,
+          0
+        ],
+        [
+          35,
+          39,
+          55,
+          0,
+          0,
+          8
+        ],
+        [
+          21,
+          5,
+          11,
+          0,
+          3,
+          3
+        ],
+        [
+          12,
+          16,
+          9,
+          0,
+          0,
+          4
+        ],
+        [
+          12,
+          5,
+          24,
+          0,
+          1,
+          0
+        ],
+        [
+          13,
+          9,
+          11,
+          0,
+          1,
+          4
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 2,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 2,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.2264,
+      "macro_f1": 0.196,
+      "per_class": {
+        "Remember": {
+          "precision": 0.3333,
+          "recall": 0.6667,
+          "f1": 0.4444,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.4839,
+          "recall": 0.3659,
+          "f1": 0.4167,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.1176,
+          "recall": 0.0476,
+          "f1": 0.0678,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.1463,
+          "recall": 0.7895,
+          "f1": 0.2469,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.1226,
+      "within_one_level_accuracy": 0.384,
+      "severe_error_rate": 0.4814,
+      "ece": 0.2129,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          32,
+          0,
+          0,
+          3,
+          1,
+          12
+        ],
+        [
+          26,
+          0,
+          0,
+          8,
+          3,
+          100
+        ],
+        [
+          12,
+          0,
+          0,
+          0,
+          8,
+          23
+        ],
+        [
+          9,
+          0,
+          0,
+          15,
+          0,
+          17
+        ],
+        [
+          14,
+          0,
+          0,
+          3,
+          2,
+          23
+        ],
+        [
+          3,
+          0,
+          0,
+          2,
+          3,
+          30
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 3,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 3,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.3438,
+      "macro_f1": 0.3355,
+      "per_class": {
+        "Remember": {
+          "precision": 0.3696,
+          "recall": 0.7083,
+          "f1": 0.4857,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 1.0,
+          "recall": 0.1022,
+          "f1": 0.1854,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.1111,
+          "recall": 0.0698,
+          "f1": 0.0857,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.5417,
+          "recall": 0.6341,
+          "f1": 0.5843,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.6,
+          "recall": 0.2143,
+          "f1": 0.3158,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.2222,
+          "recall": 0.8947,
+          "f1": 0.356,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.2707,
+      "within_one_level_accuracy": 0.5272,
+      "severe_error_rate": 0.3352,
+      "ece": 0.1146,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          34,
+          0,
+          5,
+          3,
+          1,
+          5
+        ],
+        [
+          27,
+          14,
+          13,
+          10,
+          0,
+          73
+        ],
+        [
+          16,
+          0,
+          3,
+          1,
+          3,
+          20
+        ],
+        [
+          5,
+          0,
+          1,
+          26,
+          0,
+          9
+        ],
+        [
+          8,
+          0,
+          5,
+          8,
+          9,
+          12
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          2,
+          34
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 4,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 4,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.4241,
+      "macro_f1": 0.4283,
+      "per_class": {
+        "Remember": {
+          "precision": 0.3415,
+          "recall": 0.875,
+          "f1": 0.4912,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 1.0,
+          "recall": 0.1533,
+          "f1": 0.2658,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.25,
+          "recall": 0.186,
+          "f1": 0.2133,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.6279,
+          "recall": 0.6585,
+          "f1": 0.6429,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.75,
+          "recall": 0.3571,
+          "f1": 0.4839,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.3182,
+          "recall": 0.9211,
+          "f1": 0.473,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.4442,
+      "within_one_level_accuracy": 0.659,
+      "severe_error_rate": 0.2264,
+      "ece": 0.105,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          42,
+          0,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          50,
+          21,
+          16,
+          8,
+          1,
+          41
+        ],
+        [
+          15,
+          0,
+          8,
+          1,
+          3,
+          16
+        ],
+        [
+          5,
+          0,
+          1,
+          27,
+          0,
+          8
+        ],
+        [
+          9,
+          0,
+          4,
+          7,
+          15,
+          7
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          35
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 5,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 5,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.5616,
+      "macro_f1": 0.5713,
+      "per_class": {
+        "Remember": {
+          "precision": 0.4078,
+          "recall": 0.875,
+          "f1": 0.5563,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8772,
+          "recall": 0.365,
+          "f1": 0.5155,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.3818,
+          "recall": 0.4884,
+          "f1": 0.4286,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.6522,
+          "recall": 0.7317,
+          "f1": 0.6897,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8571,
+          "recall": 0.4286,
+          "f1": 0.5714,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.5224,
+          "recall": 0.9211,
+          "f1": 0.6667,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.5944,
+      "within_one_level_accuracy": 0.7765,
+      "severe_error_rate": 0.1289,
+      "ece": 0.0666,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          42,
+          1,
+          3,
+          0,
+          0,
+          2
+        ],
+        [
+          40,
+          50,
+          22,
+          9,
+          1,
+          15
+        ],
+        [
+          7,
+          1,
+          21,
+          1,
+          2,
+          11
+        ],
+        [
+          4,
+          3,
+          2,
+          30,
+          0,
+          2
+        ],
+        [
+          8,
+          1,
+          7,
+          6,
+          18,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          35
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 6,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 6,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.6332,
+      "macro_f1": 0.6487,
+      "per_class": {
+        "Remember": {
+          "precision": 0.4731,
+          "recall": 0.9167,
+          "f1": 0.6241,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8714,
+          "recall": 0.4453,
+          "f1": 0.5894,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.4444,
+          "recall": 0.6512,
+          "f1": 0.5283,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.7442,
+          "recall": 0.7805,
+          "f1": 0.7619,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.7419,
+          "recall": 0.5476,
+          "f1": 0.6301,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.6735,
+          "recall": 0.8684,
+          "f1": 0.7586,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.7182,
+      "within_one_level_accuracy": 0.8453,
+      "severe_error_rate": 0.0831,
+      "ece": 0.1096,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          44,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          38,
+          61,
+          23,
+          6,
+          3,
+          6
+        ],
+        [
+          4,
+          1,
+          28,
+          1,
+          2,
+          7
+        ],
+        [
+          3,
+          4,
+          2,
+          32,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          8,
+          4,
+          23,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          2,
+          33
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 7,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 7,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.6848,
+      "macro_f1": 0.6935,
+      "per_class": {
+        "Remember": {
+          "precision": 0.5176,
+          "recall": 0.9167,
+          "f1": 0.6617,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8539,
+          "recall": 0.5547,
+          "f1": 0.6726,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.5283,
+          "recall": 0.6512,
+          "f1": 0.5833,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.775,
+          "recall": 0.7561,
+          "f1": 0.7654,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.7714,
+          "recall": 0.6429,
+          "f1": 0.7013,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.7021,
+          "recall": 0.8684,
+          "f1": 0.7765,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.75,
+      "within_one_level_accuracy": 0.8682,
+      "severe_error_rate": 0.0774,
+      "ece": 0.1153,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          44,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          35,
+          76,
+          14,
+          5,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          28,
+          1,
+          2,
+          8
+        ],
+        [
+          1,
+          5,
+          4,
+          31,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          5,
+          3,
+          27,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          2,
+          33
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 8,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 8,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.6991,
+      "macro_f1": 0.7096,
+      "per_class": {
+        "Remember": {
+          "precision": 0.5366,
+          "recall": 0.9167,
+          "f1": 0.6769,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8636,
+          "recall": 0.5547,
+          "f1": 0.6756,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.5849,
+          "recall": 0.7209,
+          "f1": 0.6458,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.7045,
+          "recall": 0.7561,
+          "f1": 0.7294,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8286,
+          "recall": 0.6905,
+          "f1": 0.7532,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.7021,
+          "recall": 0.8684,
+          "f1": 0.7765,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.7588,
+      "within_one_level_accuracy": 0.8653,
+      "severe_error_rate": 0.0716,
+      "ece": 0.1403,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          44,
+          1,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          34,
+          76,
+          11,
+          8,
+          3,
+          5
+        ],
+        [
+          0,
+          2,
+          31,
+          1,
+          2,
+          7
+        ],
+        [
+          1,
+          5,
+          4,
+          31,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          4,
+          3,
+          29,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          33
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 9,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 9,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7192,
+      "macro_f1": 0.7305,
+      "per_class": {
+        "Remember": {
+          "precision": 0.557,
+          "recall": 0.9167,
+          "f1": 0.6929,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8681,
+          "recall": 0.5766,
+          "f1": 0.693,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.6078,
+          "recall": 0.7209,
+          "f1": 0.6596,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.7381,
+          "recall": 0.7561,
+          "f1": 0.747,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.825,
+          "recall": 0.7857,
+          "f1": 0.8049,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.7174,
+          "recall": 0.8684,
+          "f1": 0.7857,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.7882,
+      "within_one_level_accuracy": 0.8825,
+      "severe_error_rate": 0.063,
+      "ece": 0.1416,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          44,
+          1,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          32,
+          79,
+          11,
+          7,
+          3,
+          5
+        ],
+        [
+          0,
+          3,
+          31,
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          5,
+          4,
+          31,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          33,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          2,
+          33
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 10,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 10,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7307,
+      "macro_f1": 0.7434,
+      "per_class": {
+        "Remember": {
+          "precision": 0.5641,
+          "recall": 0.9167,
+          "f1": 0.6984,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.871,
+          "recall": 0.5912,
+          "f1": 0.7043,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.6038,
+          "recall": 0.7442,
+          "f1": 0.6667,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.7805,
+          "recall": 0.7805,
+          "f1": 0.7805,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8684,
+          "recall": 0.7857,
+          "f1": 0.825,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.7174,
+          "recall": 0.8684,
+          "f1": 0.7857,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.8023,
+      "within_one_level_accuracy": 0.8968,
+      "severe_error_rate": 0.0573,
+      "ece": 0.1571,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          44,
+          1,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          32,
+          81,
+          12,
+          5,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          32,
+          1,
+          1,
+          6
+        ],
+        [
+          0,
+          5,
+          4,
+          32,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          33,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          2,
+          33
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 11,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 11,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7393,
+      "macro_f1": 0.7502,
+      "per_class": {
+        "Remember": {
+          "precision": 0.5733,
+          "recall": 0.8958,
+          "f1": 0.6992,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.875,
+          "recall": 0.6131,
+          "f1": 0.721,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.6038,
+          "recall": 0.7442,
+          "f1": 0.6667,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.8,
+          "recall": 0.7805,
+          "f1": 0.7901,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.85,
+          "recall": 0.8095,
+          "f1": 0.8293,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.7333,
+          "recall": 0.8684,
+          "f1": 0.7952,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.8027,
+      "within_one_level_accuracy": 0.8968,
+      "severe_error_rate": 0.0573,
+      "ece": 0.157,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          43,
+          1,
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          30,
+          84,
+          11,
+          5,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          32,
+          1,
+          1,
+          6
+        ],
+        [
+          0,
+          5,
+          4,
+          32,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          34,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          3,
+          33
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 12,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 12,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7479,
+      "macro_f1": 0.7593,
+      "per_class": {
+        "Remember": {
+          "precision": 0.5867,
+          "recall": 0.9167,
+          "f1": 0.7154,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8763,
+          "recall": 0.6204,
+          "f1": 0.7265,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.6038,
+          "recall": 0.7442,
+          "f1": 0.6667,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.8378,
+          "recall": 0.7561,
+          "f1": 0.7949,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8571,
+          "recall": 0.8571,
+          "f1": 0.8571,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.7333,
+          "recall": 0.8684,
+          "f1": 0.7952,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.8129,
+      "within_one_level_accuracy": 0.9026,
+      "severe_error_rate": 0.0602,
+      "ece": 0.1534,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          44,
+          1,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          30,
+          85,
+          11,
+          3,
+          3,
+          5
+        ],
+        [
+          0,
+          3,
+          32,
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          5,
+          4,
+          31,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          36,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          2,
+          33
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 13,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 13,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7307,
+      "macro_f1": 0.7407,
+      "per_class": {
+        "Remember": {
+          "precision": 0.5584,
+          "recall": 0.8958,
+          "f1": 0.688,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.875,
+          "recall": 0.6131,
+          "f1": 0.721,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.5614,
+          "recall": 0.7442,
+          "f1": 0.64,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.8235,
+          "recall": 0.6829,
+          "f1": 0.7467,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8537,
+          "recall": 0.8333,
+          "f1": 0.8434,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.75,
+          "recall": 0.8684,
+          "f1": 0.8049,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.8094,
+      "within_one_level_accuracy": 0.8968,
+      "severe_error_rate": 0.0602,
+      "ece": 0.1308,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          43,
+          1,
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          32,
+          84,
+          11,
+          3,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          32,
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          6,
+          6,
+          28,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          2,
+          33
+        ]
+      ],
+      "is_best_so_far": false
+    },
+    {
+      "round": 14,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 14,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7479,
+      "macro_f1": 0.759,
+      "per_class": {
+        "Remember": {
+          "precision": 0.5789,
+          "recall": 0.9167,
+          "f1": 0.7097,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8776,
+          "recall": 0.6277,
+          "f1": 0.7319,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.5789,
+          "recall": 0.7674,
+          "f1": 0.66,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.8485,
+          "recall": 0.6829,
+          "f1": 0.7568,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8605,
+          "recall": 0.881,
+          "f1": 0.8706,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.7857,
+          "recall": 0.8684,
+          "f1": 0.825,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.8322,
+      "within_one_level_accuracy": 0.9083,
+      "severe_error_rate": 0.0487,
+      "ece": 0.1418,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          44,
+          1,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          31,
+          86,
+          11,
+          3,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          33,
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          6,
+          6,
+          28,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          1,
+          37,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          2,
+          33
+        ]
+      ],
+      "is_best_so_far": false
+    },
+    {
+      "round": 15,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 15,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7593,
+      "macro_f1": 0.7685,
+      "per_class": {
+        "Remember": {
+          "precision": 0.5915,
+          "recall": 0.875,
+          "f1": 0.7059,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8667,
+          "recall": 0.6642,
+          "f1": 0.7521,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.6,
+          "recall": 0.7674,
+          "f1": 0.6735,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.8529,
+          "recall": 0.7073,
+          "f1": 0.7733,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8605,
+          "recall": 0.881,
+          "f1": 0.8706,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.8049,
+          "recall": 0.8684,
+          "f1": 0.8354,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.8406,
+      "within_one_level_accuracy": 0.9112,
+      "severe_error_rate": 0.0458,
+      "ece": 0.1348,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          42,
+          2,
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          29,
+          91,
+          9,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          33,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          6,
+          6,
+          29,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          1,
+          37,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          2,
+          33
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 16,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 16,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7708,
+      "macro_f1": 0.7757,
+      "per_class": {
+        "Remember": {
+          "precision": 0.6176,
+          "recall": 0.875,
+          "f1": 0.7241,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8716,
+          "recall": 0.6934,
+          "f1": 0.7724,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.6111,
+          "recall": 0.7674,
+          "f1": 0.6804,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.8485,
+          "recall": 0.6829,
+          "f1": 0.7568,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8605,
+          "recall": 0.881,
+          "f1": 0.8706,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.8095,
+          "recall": 0.8947,
+          "f1": 0.85,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.8427,
+      "within_one_level_accuracy": 0.9112,
+      "severe_error_rate": 0.0458,
+      "ece": 0.1344,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          42,
+          2,
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          25,
+          95,
+          9,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          33,
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          6,
+          6,
+          28,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          1,
+          37,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          2,
+          34
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 17,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 17,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7822,
+      "macro_f1": 0.787,
+      "per_class": {
+        "Remember": {
+          "precision": 0.6308,
+          "recall": 0.8542,
+          "f1": 0.7257,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8673,
+          "recall": 0.7153,
+          "f1": 0.784,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.6471,
+          "recall": 0.7674,
+          "f1": 0.7021,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.8571,
+          "recall": 0.7317,
+          "f1": 0.7895,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8605,
+          "recall": 0.881,
+          "f1": 0.8706,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.8095,
+          "recall": 0.8947,
+          "f1": 0.85,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.852,
+      "within_one_level_accuracy": 0.9198,
+      "severe_error_rate": 0.043,
+      "ece": 0.1415,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          41,
+          4,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          24,
+          98,
+          7,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          33,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          5,
+          6,
+          30,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          1,
+          37,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          2,
+          34
+        ]
+      ],
+      "is_best_so_far": true
+    },
+    {
+      "round": 18,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 18,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7794,
+      "macro_f1": 0.7803,
+      "per_class": {
+        "Remember": {
+          "precision": 0.6452,
+          "recall": 0.8333,
+          "f1": 0.7273,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8696,
+          "recall": 0.7299,
+          "f1": 0.7937,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.6111,
+          "recall": 0.7674,
+          "f1": 0.6804,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.8529,
+          "recall": 0.7073,
+          "f1": 0.7733,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8571,
+          "recall": 0.8571,
+          "f1": 0.8571,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.8095,
+          "recall": 0.8947,
+          "f1": 0.85,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.8436,
+      "within_one_level_accuracy": 0.9083,
+      "severe_error_rate": 0.043,
+      "ece": 0.1287,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          40,
+          3,
+          4,
+          0,
+          0,
+          1
+        ],
+        [
+          22,
+          100,
+          7,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          33,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          6,
+          6,
+          29,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          2,
+          1,
+          36,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          2,
+          34
+        ]
+      ],
+      "is_best_so_far": false
+    },
+    {
+      "round": 19,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 19,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7822,
+      "macro_f1": 0.7831,
+      "per_class": {
+        "Remember": {
+          "precision": 0.6508,
+          "recall": 0.8542,
+          "f1": 0.7387,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8621,
+          "recall": 0.7299,
+          "f1": 0.7905,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.66,
+          "recall": 0.7674,
+          "f1": 0.7097,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.8529,
+          "recall": 0.7073,
+          "f1": 0.7733,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8372,
+          "recall": 0.8571,
+          "f1": 0.8471,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.7907,
+          "recall": 0.8947,
+          "f1": 0.8395,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.8289,
+      "within_one_level_accuracy": 0.9083,
+      "severe_error_rate": 0.0516,
+      "ece": 0.131,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          41,
+          3,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          22,
+          100,
+          6,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          33,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          6,
+          6,
+          29,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          1,
+          1,
+          36,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          2,
+          34
+        ]
+      ],
+      "is_best_so_far": false
+    },
+    {
+      "round": 20,
+      "status": "COMPLETE",
+      "n_clients": 8,
+      "upload_bytes": 564196056,
+      "download_bytes": 564368088,
+      "upload_mb": 538.0593,
+      "download_mb": 538.2234,
+      "communication_mb": 1076.2826,
+      "per_client_upload_bytes": {
+        "teacher_site_00": 70524507,
+        "teacher_site_01": 70524507,
+        "teacher_site_02": 70524507,
+        "teacher_site_03": 70524507,
+        "teacher_site_04": 70524507,
+        "teacher_site_05": 70524507,
+        "teacher_site_06": 70524507,
+        "teacher_site_07": 70524507
+      },
+      "per_client_download_bytes": {
+        "teacher_site_00": 70546011,
+        "teacher_site_01": 70546011,
+        "teacher_site_02": 70546011,
+        "teacher_site_03": 70546011,
+        "teacher_site_04": 70546011,
+        "teacher_site_05": 70546011,
+        "teacher_site_06": 70546011,
+        "teacher_site_07": 70546011
+      },
+      "execution": {
+        "round": 20,
+        "optimizer_steps_per_client": {
+          "teacher_site_00": 75,
+          "teacher_site_01": 42,
+          "teacher_site_02": 78,
+          "teacher_site_03": 33,
+          "teacher_site_04": 36,
+          "teacher_site_05": 18,
+          "teacher_site_06": 30,
+          "teacher_site_07": 3
+        },
+        "optimizer_steps_round_total": 315,
+        "clients_reporting": 8
+      },
+      "accuracy": 0.7908,
+      "macro_f1": 0.7917,
+      "per_class": {
+        "Remember": {
+          "precision": 0.6721,
+          "recall": 0.8542,
+          "f1": 0.7523,
+          "support": 48
+        },
+        "Understand": {
+          "precision": 0.8571,
+          "recall": 0.7445,
+          "f1": 0.7969,
+          "support": 137
+        },
+        "Apply": {
+          "precision": 0.68,
+          "recall": 0.7907,
+          "f1": 0.7312,
+          "support": 43
+        },
+        "Analyze": {
+          "precision": 0.8529,
+          "recall": 0.7073,
+          "f1": 0.7733,
+          "support": 41
+        },
+        "Evaluate": {
+          "precision": 0.8571,
+          "recall": 0.8571,
+          "f1": 0.8571,
+          "support": 42
+        },
+        "Create": {
+          "precision": 0.7907,
+          "recall": 0.8947,
+          "f1": 0.8395,
+          "support": 38
+        }
+      },
+      "quadratic_weighted_kappa": 0.833,
+      "within_one_level_accuracy": 0.914,
+      "severe_error_rate": 0.0516,
+      "ece": 0.1368,
+      "n_eval": 349,
+      "confusion_matrix": [
+        [
+          41,
+          4,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          20,
+          102,
+          6,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          34,
+          1,
+          1,
+          4
+        ],
+        [
+          0,
+          6,
+          6,
+          29,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          1,
+          1,
+          36,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          2,
+          34
+        ]
+      ],
+      "is_best_so_far": true
+    }
+  ],
+  "artifact_paths": {
+    "global_adapter": "D:\\Eduguard\\artifacts\\federated\\models\\qwen_bloom_federated0.5B_fedprox_noniid_a0.5",
+    "round_checkpoint": "D:\\Eduguard\\artifacts\\federated\\runs\\fedprox_noniid_a0.5\\round_checkpoint.json",
+    "results_json": "D:\\Eduguard\\artifacts\\federated\\results\\federated_lora_fedprox_noniid_a0.5.json",
+    "train_csv": "D:\\Eduguard\\data\\figshare_bloom_v1_train.csv",
+    "test_csv": "D:\\Eduguard\\data\\figshare_bloom_v1_test.csv"
+  },
+  "trainable_key_predicate": {
+    "function": "training.federated.aggregation.is_trainable_key",
+    "matches_lora": true,
+    "matches_score_head": true,
+    "example_keys": [
+      "base_model.model.layers.0.self_attn.q_proj.lora_A.default",
+      "base_model.score.weight"
+    ]
+  },
+  "final_test_metrics": {
+    "accuracy": 0.7943,
+    "macro_f1": 0.7848,
+    "per_class": {
+      "Remember": {
+        "precision": 0.7377,
+        "recall": 0.9375,
+        "f1": 0.8257,
+        "support": 48
+      },
+      "Understand": {
+        "precision": 0.9115,
+        "recall": 0.7464,
+        "f1": 0.8207,
+        "support": 138
+      },
+      "Apply": {
+        "precision": 0.6458,
+        "recall": 0.7209,
+        "f1": 0.6813,
+        "support": 43
+      },
+      "Analyze": {
+        "precision": 0.7907,
+        "recall": 0.8293,
+        "f1": 0.8095,
+        "support": 41
+      },
+      "Evaluate": {
+        "precision": 0.8,
+        "recall": 0.8372,
+        "f1": 0.8182,
+        "support": 43
+      },
+      "Create": {
+        "precision": 0.725,
+        "recall": 0.7838,
+        "f1": 0.7532,
+        "support": 37
+      }
+    },
+    "quadratic_weighted_kappa": 0.8315,
+    "within_one_level_accuracy": 0.8857,
+    "severe_error_rate": 0.0571,
+    "ece": 0.1625,
+    "n_eval": 350,
+    "confusion_matrix": [
+      [
+        45,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        13,
+        103,
+        10,
+        6,
+        5,
+        1
+      ],
+      [
+        1,
+        1,
+        31,
+        0,
+        2,
+        8
+      ],
+      [
+        1,
+        6,
+        0,
+        34,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        1,
+        36,
+        2
+      ],
+      [
+        0,
+        0,
+        4,
+        2,
+        2,
+        29
+      ]
+    ]
+  },
+  "client_sizes": {
+    "teacher_site_00": 394,
+    "teacher_site_01": 220,
+    "teacher_site_02": 415,
+    "teacher_site_03": 164,
+    "teacher_site_04": 183,
+    "teacher_site_05": 94,
+    "teacher_site_06": 146,
+    "teacher_site_07": 15
+  },
+  "client_label_distribution": {
+    "teacher_site_00": {
+      "Remember": 0.152284,
+      "Understand": 0.690355,
+      "Apply": 0.0,
+      "Analyze": 0.121827,
+      "Evaluate": 0.002538,
+      "Create": 0.032995
+    },
+    "teacher_site_01": {
+      "Remember": 0.063636,
+      "Understand": 0.127273,
+      "Apply": 0.131818,
+      "Analyze": 0.090909,
+      "Evaluate": 0.468182,
+      "Create": 0.118182
+    },
+    "teacher_site_02": {
+      "Remember": 0.009639,
+      "Understand": 0.819277,
+      "Apply": 0.043373,
+      "Analyze": 0.089157,
+      "Evaluate": 0.007229,
+      "Create": 0.031325
+    },
+    "teacher_site_03": {
+      "Remember": 0.073171,
+      "Understand": 0.0,
+      "Apply": 0.390244,
+      "Analyze": 0.04878,
+      "Evaluate": 0.182927,
+      "Create": 0.304878
+    },
+    "teacher_site_04": {
+      "Remember": 0.344262,
+      "Understand": 0.0,
+      "Apply": 0.005464,
+      "Analyze": 0.251366,
+      "Evaluate": 0.169399,
+      "Create": 0.229508
+    },
+    "teacher_site_05": {
+      "Remember": 0.446809,
+      "Understand": 0.0,
+      "Apply": 0.053191,
+      "Analyze": 0.351064,
+      "Evaluate": 0.0,
+      "Create": 0.148936
+    },
+    "teacher_site_06": {
+      "Remember": 0.191781,
+      "Understand": 0.0,
+      "Apply": 0.547945,
+      "Analyze": 0.0,
+      "Evaluate": 0.212329,
+      "Create": 0.047945
+    },
+    "teacher_site_07": {
+      "Remember": 0.133333,
+      "Understand": 0.0,
+      "Apply": 0.133333,
+      "Analyze": 0.0,
+      "Evaluate": 0.0,
+      "Create": 0.733333
+    }
+  },
+  "simulation": "eduguard_federated_qwen25_0.5b_bloom_lora",
+  "best_checkpoint": {
+    "best_round": 20,
+    "best_val_metrics": {
+      "accuracy": 0.7908,
+      "macro_f1": 0.7917,
+      "quadratic_weighted_kappa": 0.833,
+      "within_one_level_accuracy": 0.914,
+      "severe_error_rate": 0.0516,
+      "ece": 0.1368,
+      "n_eval": 349
+    },
+    "best_adapter_path": "D:\\Eduguard\\artifacts\\federated\\models\\qwen_bloom_federated0.5B_fedprox_noniid_a0.5_best"
+  },
+  "best_test_metrics": {
+    "accuracy": 0.7943,
+    "macro_f1": 0.7848,
+    "per_class": {
+      "Remember": {
+        "precision": 0.7377,
+        "recall": 0.9375,
+        "f1": 0.8257,
+        "support": 48
+      },
+      "Understand": {
+        "precision": 0.9115,
+        "recall": 0.7464,
+        "f1": 0.8207,
+        "support": 138
+      },
+      "Apply": {
+        "precision": 0.6458,
+        "recall": 0.7209,
+        "f1": 0.6813,
+        "support": 43
+      },
+      "Analyze": {
+        "precision": 0.7907,
+        "recall": 0.8293,
+        "f1": 0.8095,
+        "support": 41
+      },
+      "Evaluate": {
+        "precision": 0.8,
+        "recall": 0.8372,
+        "f1": 0.8182,
+        "support": 43
+      },
+      "Create": {
+        "precision": 0.725,
+        "recall": 0.7838,
+        "f1": 0.7532,
+        "support": 37
+      }
+    },
+    "quadratic_weighted_kappa": 0.8315,
+    "within_one_level_accuracy": 0.8857,
+    "severe_error_rate": 0.0571,
+    "ece": 0.1625,
+    "n_eval": 350,
+    "confusion_matrix": [
+      [
+        45,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        13,
+        103,
+        10,
+        6,
+        5,
+        1
+      ],
+      [
+        1,
+        1,
+        31,
+        0,
+        2,
+        8
+      ],
+      [
+        1,
+        6,
+        0,
+        34,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        1,
+        36,
+        2
+      ],
+      [
+        0,
+        0,
+        4,
+        2,
+        2,
+        29
+      ]
+    ]
+  },
+  "privacy_disclaimer": "Federated training keeps raw client data local during collaborative optimization but does not by itself provide formal protection against inference attacks on updates, secure aggregation, or differential privacy."
+}

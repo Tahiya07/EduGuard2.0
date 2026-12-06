@@ -7,6 +7,7 @@ This repository is a curated, readable snapshot of the EduGuard application and 
 - `backend/` — FastAPI application, authentication, academic-assistant services, and live federated API.
 - `frontend/` — Next.js user interface. Large demonstration videos and build output are omitted.
 - Root Python modules — shared application components imported by the backend (retrieval, ingestion, Bloom policy, summarization, and model adapters).
+- `federated_learning/` — federated experiment launchers and result evidence, with a guide to the canonical code and configs.
 - `training/` and `privacy/` — federated learning implementation and privacy evaluation code.
 - `experiments/multitask_generation/` — selected training, validation, and evaluation scripts for the multitask generator.
 - `data/figshare_bloom_v1/` — Figshare Bloom classification train/validation/test splits, audit, and attribution notes.
